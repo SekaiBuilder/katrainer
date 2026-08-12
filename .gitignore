@@ -1,2 +1,5 @@
 .DS_Store
 Thumbs.db
+
+# Índice local de CodeGraph (estado de esta máquina)
+.codegraph/
